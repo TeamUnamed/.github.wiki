@@ -1,5 +1,5 @@
 ## Getting Started
-Remember, do not commit directly to the **main branch**, use the *dev branch** for all active work.
+Remember, do not commit directly to the **main branch**, use the **dev branch** for all active work.
 ### Create a new issue
 When you are ready to work on a specific feature, **create an issue** or pick one that is not already assigned. Make sure you:
 1. Select any appropriate labels.
