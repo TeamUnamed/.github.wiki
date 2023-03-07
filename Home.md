@@ -1,3 +1,3 @@
-Welcome to the TeamUnamed wiki!
+Welcome to the [TeamUnamed](https://github.com/TeamUnamed) wiki!
 
-Take a look at the [Contributing Guide](Contributing)
+Take a look at the [Contributing Guide](Contributing).
